@@ -104,8 +104,7 @@ def fixed_tests():
             rows.append(dict(case=f"{method}_unequal_n_{len(x0)}_{len(x1)}", target=target,
                              piecewise=va, quantile_quadrature=vb, current=vc, status="pass"))
 
-    # Production accepts an almost-normalized measure here. Its endpoint clips
-    # at 1, while the denominator integrates over all supplied mass.
+    # Regression case: a tiny excess probability on a very high income.
     x = [1, 10**14]
     weights = [Fraction(1), Fraction(1, 20_000_000_000)]
     total = sum(weights)
@@ -113,9 +112,35 @@ def fixed_tests():
     exact = piecewise_exact(x, normalized, [Fraction(1)])[0]
     numeric = empirical_quantile_integral(x, normalized, 1.)
     current = float(income_shares(x, list(map(float, weights)), [1.])[0])
-    assert exact == numeric == 1. and current < .001
+    assert exact == numeric == current == 1.
     rows.append(dict(case="accepted_overweight_extreme_tail", target="S(1)", piecewise=exact,
-                     quantile_quadrature=numeric, current=current, status="normalization_edge"))
+                     quantile_quadrature=numeric, current=current, status="pass"))
+    # Subnormalized inputs inside tolerance also use the same probability measure.
+    weights = [Fraction(2, 5), Fraction(3, 5) - Fraction(1, 20_000_000_000)]
+    normalized = [w/sum(weights) for w in weights]
+    p = [Fraction(0), *map(Fraction, (".4", ".9")), Fraction(1)]
+    x = [1, 3]
+    current = income_shares(x, list(map(float, weights)), list(map(float, p)))
+    exact = piecewise_exact(x, normalized, p)
+    numeric = [empirical_quantile_integral(x, normalized, float(cut)) for cut in p]
+    np.testing.assert_allclose([current, numeric], [exact, exact], atol=1e-14, rtol=0)
+    assert current[0] == 0 < current[1] <= current[2] < current[3] == 1
+    for cut, a, b, c in zip(p, exact, numeric, current):
+        rows.append(dict(case="accepted_underweight", target=f"S({float(cut):g})",
+                         piecewise=a, quantile_quadrature=b, current=c, status="pass"))
+    for name, invalid in (
+        ("negative_weight", [-.1, 1.1]), ("nan_weight", [np.nan, 1.]),
+        ("infinite_weight", [0., np.inf]), ("zero_total", [0., 0.]),
+        ("overflow_total", [1e308, 1e308]), ("outside_tolerance", [.4, .5]),
+        ("shape_mismatch", [1.]),
+    ):
+        try:
+            income_shares([1, 2], invalid)
+        except ValueError:
+            rows.append(dict(case=name, target="weight_validation", piecewise="",
+                             quantile_quadrature="", current="", status="rejected_as_expected"))
+        else:
+            raise AssertionError(f"Weights should have been rejected: {name}")
     return rows
 
 
@@ -247,7 +272,7 @@ def main():
     write_csv(args.output/"fixed_sample_tests.csv", fixed)
     write_csv(args.output/"theoretical_truth.csv", theoretical)
     write_csv(args.output/"original_results_diagnostics.csv", original)
-    print(f"{len(fixed)-1} fixed comparisons passed; 1 normalization edge reproduced")
+    print(f"{len(fixed)} fixed sample and input checks passed")
     print(f"{len(theoretical)} theoretical targets and {len(original)} diagnostic rows verified")
 
 

@@ -10,6 +10,7 @@ from scipy.stats import gamma
 
 CUTS = (0.4, 0.9)
 DEFAULT_SEED = 20261205
+WEIGHT_SUM_TOLERANCE = 1e-10
 
 
 class DRMNumericalError(RuntimeError):
@@ -62,7 +63,7 @@ def fit_drm(x0, x1, basis):
     slope = beta[1] / scale
     theta = np.array([beta[0] - center * slope, slope])
     weights = np.stack((pi0 / n0, pi1 / n1))
-    if not np.allclose(weights.sum(axis=1), 1, atol=1e-10, rtol=0):
+    if not np.allclose(weights.sum(axis=1), 1, atol=WEIGHT_SUM_TOLERANCE, rtol=0):
         raise DRMNumericalError("Raw DRM weights violate probability constraints")
     return z, theta, weights, rho
 
@@ -71,19 +72,31 @@ def income_shares(values, weights, cuts=CUTS):
     """Integrate the steps of the weighted empirical quantile function."""
     weights = np.asarray(weights, dtype=float)
     values = np.asarray(values, dtype=float)
-    if (values.ndim != 1 or values.shape != weights.shape
-            or not np.all(np.isfinite(values) & (values > 0))
-            or not np.all(np.isfinite(weights) & (weights >= 0))
-            or not np.isclose(weights.sum(), 1, atol=1e-10, rtol=0)):
-        raise ValueError("Expected positive incomes and normalized probability weights")
+    if (values.ndim != 1 or not values.size or values.shape != weights.shape
+            or not np.all(np.isfinite(values) & (values > 0))):
+        raise ValueError("Expected a nonempty vector of positive finite incomes and matching weights")
+    if not np.all(np.isfinite(weights) & (weights >= 0)):
+        raise ValueError("Weights must be finite and nonnegative")
+    with np.errstate(over="ignore"):
+        total_weight = weights.sum()
+    if not np.isfinite(total_weight) or total_weight <= 0:
+        raise ValueError("Weight sum must be finite and positive")
+    if not np.isclose(total_weight, 1, atol=WEIGHT_SUM_TOLERANCE, rtol=0):
+        raise ValueError("Probability weights must sum to one within tolerance")
+    weights = weights / total_weight
     cuts = np.asarray(cuts, dtype=float)
-    if not np.all((cuts >= 0) & (cuts <= 1)):
-        raise ValueError("Cutoffs must be in [0, 1]")
+    if cuts.ndim != 1 or not np.all((cuts >= 0) & (cuts <= 1)):
+        raise ValueError("Cutoffs must be a vector in [0, 1]")
     order = np.argsort(values)
     x, w = values[order], weights[order]
     left = np.r_[0.0, np.cumsum(w[:-1])]
     mass = np.clip(cuts[:, None] - left, 0.0, w)
-    return (mass @ x) / (w @ x)
+    mean = w @ x
+    if not np.isfinite(mean) or mean <= 0:
+        raise ValueError("Weighted mean income must be finite and positive")
+    shares = np.clip((mass @ x) / mean, 0.0, 1.0)
+    # At p=1 the entire numerator equals the denominator exactly.
+    return np.where(cuts == 1, 1.0, shares)
 
 
 def metrics(shares):
