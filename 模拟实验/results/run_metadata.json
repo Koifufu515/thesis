@@ -1,0 +1,81 @@
+{
+  "seed": 20261205,
+  "random_generator": "NumPy PCG64; SeedSequence(seed, spawn_key=(dgp,n0,n1))",
+  "repetitions_per_scenario": 2000,
+  "started_utc": "2026-12-05T12:12:45.049780+00:00",
+  "ended_utc": "2026-12-05T12:12:48.775586+00:00",
+  "elapsed_seconds": 3.725866457913071,
+  "environment": {
+    "python": "3.10.11",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.8"
+  },
+  "scenarios": [
+    {
+      "dgp": 1,
+      "n0": 100,
+      "n1": 100,
+      "requested": 2000,
+      "paired": 2000,
+      "successful": {
+        "EMP": 2000,
+        "DRM-MELE": 2000
+      },
+      "failure_reasons": {
+        "EMP": {},
+        "DRM-MELE": {}
+      },
+      "elapsed_seconds": 0.6788446250138804
+    },
+    {
+      "dgp": 1,
+      "n0": 300,
+      "n1": 300,
+      "requested": 2000,
+      "paired": 2000,
+      "successful": {
+        "EMP": 2000,
+        "DRM-MELE": 2000
+      },
+      "failure_reasons": {
+        "EMP": {},
+        "DRM-MELE": {}
+      },
+      "elapsed_seconds": 0.9902023340109736
+    },
+    {
+      "dgp": 2,
+      "n0": 100,
+      "n1": 100,
+      "requested": 2000,
+      "paired": 2000,
+      "successful": {
+        "EMP": 2000,
+        "DRM-MELE": 2000
+      },
+      "failure_reasons": {
+        "EMP": {},
+        "DRM-MELE": {}
+      },
+      "elapsed_seconds": 0.7305240830173716
+    },
+    {
+      "dgp": 2,
+      "n0": 300,
+      "n1": 300,
+      "requested": 2000,
+      "paired": 2000,
+      "successful": {
+        "EMP": 2000,
+        "DRM-MELE": 2000
+      },
+      "failure_reasons": {
+        "EMP": {},
+        "DRM-MELE": {}
+      },
+      "elapsed_seconds": 1.0667839590460062
+    }
+  ]
+}

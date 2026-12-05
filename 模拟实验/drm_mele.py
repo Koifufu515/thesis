@@ -12,6 +12,10 @@ CUTS = (0.4, 0.9)
 DEFAULT_SEED = 20261205
 
 
+class DRMNumericalError(RuntimeError):
+    """The optimizer or its probability-constraint check failed."""
+
+
 def fit_drm(x0, x1, basis):
     """Adapt the archived paired-Gini damped Newton solver to independent groups."""
     groups = tuple(np.asarray(x, dtype=float) for x in (x0, x1))
@@ -34,7 +38,9 @@ def fit_drm(x0, x1, basis):
         return np.logaddexp(0, signed * eta).sum()
 
     for _ in range(60):
-        eta = offset + design @ beta
+        # The unoptimized contraction avoids spurious floating-point flags
+        # from Accelerate's matrix-vector path on some array sizes.
+        eta = offset + np.einsum("ij,j->i", design, beta)
         pi0, pi1 = expit(-eta), expit(eta)
         residual = np.r_[pi1[:n0], -pi0[n0:]]
         score = design.T @ residual
@@ -45,19 +51,19 @@ def fit_drm(x0, x1, basis):
         current = loss(eta)
         for j in range(25):
             trial = beta - 0.5**j * step
-            if loss(offset + design @ trial) <= current + 1e-13:
+            if loss(offset + np.einsum("ij,j->i", design, trial)) <= current + 1e-13:
                 beta = trial
                 break
         else:
-            raise RuntimeError("DRM line search failed")
+            raise DRMNumericalError("DRM line search failed")
     else:
-        raise RuntimeError("DRM score did not converge")
+        raise DRMNumericalError("DRM score did not converge")
 
     slope = beta[1] / scale
     theta = np.array([beta[0] - center * slope, slope])
     weights = np.stack((pi0 / n0, pi1 / n1))
     if not np.allclose(weights.sum(axis=1), 1, atol=1e-10, rtol=0):
-        raise RuntimeError("Raw DRM weights violate probability constraints")
+        raise DRMNumericalError("Raw DRM weights violate probability constraints")
     return z, theta, weights, rho
 
 
@@ -143,19 +149,36 @@ def check_primal():
     return float(np.max(np.abs(result.x - dual_solution)))
 
 
-def run_once(dgp, rng, n0, n1):
+def dgp_spec(dgp):
     if dgp == 1:
-        distributions = ((1.5, 2), (2, 2))
-        x0, x1 = rng.chisquare(3, n0), rng.chisquare(4, n1)
-        basis = np.log
-        truth_theta = np.array([gammaln(1.5) - gammaln(2) - 0.5 * np.log(2), 0.5])
-    else:
-        distributions = ((1, 2), (1, 1))
-        x0, x1 = rng.exponential(2, n0), rng.exponential(1, n1)
-        basis = np.copy
-        truth_theta = np.array([np.log(2), -0.5])
+        return ((1.5, 2), (2, 2)), np.log, np.array([
+            gammaln(1.5) - gammaln(2) - 0.5 * np.log(2), 0.5
+        ])
+    if dgp == 2:
+        return ((1, 2), (1, 1)), np.copy, np.array([np.log(2), -0.5])
+    raise ValueError(f"Unknown DGP: {dgp}")
 
-    emp = metrics([income_shares(x, np.full(len(x), 1 / len(x))) for x in (x0, x1)])
+
+def draw_samples(dgp, rng, n0, n1):
+    if dgp == 1:
+        return rng.chisquare(3, n0), rng.chisquare(4, n1)
+    if dgp == 2:
+        return rng.exponential(2, n0), rng.exponential(1, n1)
+    raise ValueError(f"Unknown DGP: {dgp}")
+
+
+def emp_estimates(x0, x1):
+    return metrics([income_shares(x, np.full(len(x), 1 / len(x))) for x in (x0, x1)])
+
+
+def drm_estimates(z, weights):
+    return metrics([income_shares(z, row) for row in weights])
+
+
+def run_once(dgp, rng, n0, n1):
+    distributions, basis, truth_theta = dgp_spec(dgp)
+    x0, x1 = draw_samples(dgp, rng, n0, n1)
+    emp = emp_estimates(x0, x1)
     z, theta, w, rho = fit_drm(x0, x1, basis)
     log_density_ratio = theta[0] + theta[1] * basis(z)
     omega = np.exp(log_density_ratio)
@@ -169,7 +192,7 @@ def run_once(dgp, rng, n0, n1):
     check(np.all(w > 0), "strictly positive weights in the pilot")
     check(np.max(np.abs(score)) < 1e-8, "dual score in original basis")
 
-    fitted = metrics([income_shares(z, row) for row in w])
+    fitted = drm_estimates(z, w)
     shares = theoretical_shares(distributions)
     truth = metrics(shares)
     points = np.array([0.2, 1, 5, 12])
