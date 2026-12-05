@@ -1,0 +1,50 @@
+{
+  "folders": [
+    {
+      "name": "毕业论文",
+      "path": "."
+    },
+    {
+      "name": "Typst简历",
+      "path": "../大模型开发/面试准备/简历/Typst简历"
+    },
+    {
+      "path": "../大模型开发/ACM算法题"
+    }
+  ],
+  "settings": {
+    "latex-workshop.latex.tools": [
+      {
+        "name": "latexmk-xelatex",
+        "command": "/Library/TeX/texbin/latexmk",
+        "args": [
+          "-xelatex",
+          "-synctex=1",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-file-line-error",
+          "-outdir=%OUTDIR%",
+          "%DOC%"
+        ],
+        "env": {
+          "PATH": "/Library/TeX/texbin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+        }
+      }
+    ],
+    "latex-workshop.latex.recipes": [
+      {
+        "name": "XeLaTeX → PDF",
+        "tools": [
+          "latexmk-xelatex"
+        ]
+      }
+    ],
+    "latex-workshop.latex.recipe.default": "first",
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "latex-workshop.latex.outDir": "%DIR%/build",
+    "latex-workshop.view.pdf.viewer": "tab",
+    "tinymist.fontPaths": ["/Applications/Microsoft Word.app/Contents/Resources/DFonts"],
+    "tinymist.exportPdf": "onSave",
+    "tinymist.outputPath": "$dir/$name"
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "date": "2026-11-10",
+  "source_files": 64,
+  "research_rerun": false,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 2743,
+      "sha256": "8d3ef8905e5803335d1576fe0cdac3246cd41ea468f6d07f782f0739cbaebe7a"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/SKILL.md",
+      "bytes": 9808,
+      "sha256": "cbaa093861d290a8819934b959d7de996f2758ddc031048e6cc23016c097f244"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/agents/openai.yaml",
+      "bytes": 424,
+      "sha256": "d10821390319a35a8f0f6c5f2293bb02fe4960cb6a4c85bbe811a43141668bc9"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/coursework.typ",
+      "bytes": 722,
+      "sha256": "6b01026f410513345406b629536249ddbc356084354c678d94eb834c4feee131"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/degree-thesis-template.docx",
+      "bytes": 96673,
+      "sha256": "4d84ac9ddd52d962e606f23b274210a378668a07cf31c0b9399e990ecbf05127"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/icon.svg",
+      "bytes": 1210,
+      "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/lecture-reference.pdf",
+      "bytes": 381806,
+      "sha256": "8f2f81ee894468f7b533500a16561f7e529ce0995724b0cef854788412583dba"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/LICENSE",
+      "bytes": 35148,
+      "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/XMU-assets/XMU(SM)-logo-negative.png",
+      "bytes": 25468,
+      "sha256": "7d04c0e70c961149540cd30e6e7772626a731a91f927d6c59a80f1cb3ae4b1ae"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/XMU-assets/XMU(SM)-logo.png",
+      "bytes": 34048,
+      "sha256": "5e00bca66947ad2ffa8f821ff1e81f61b841e9714f02a551ddc43622cdf27c2e"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/XMU-assets/XMU-logo-negative.png",
+      "bytes": 59560,
+      "sha256": "cb809557d01508b303afffb9e4a50e83348a37b03d6df3ccfd472f15eb84679a"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/XMU-assets/XMU-logo.png",
+      "bytes": 66046,
+      "sha256": "904c9498e8e53500de6af7f24c4b2b731b7c121940720be616d606d204cc2cd8"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/XMU-assets/XMU-negative.png",
+      "bytes": 409975,
+      "sha256": "3e7012cd0c14353bc2ae9e48d09d3cde00cb0903053cd80ceb3ee2eefa460ff1"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/XMU-assets/XMU.png",
+      "bytes": 193140,
+      "sha256": "38f7ea74a9e2b6e26cfe2929b35c16bc74ece510f0012fb9893d2dcda379b4e6"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/XMU-assets/otherXMU.jpg",
+      "bytes": 37086,
+      "sha256": "cc603ab867eedd50638a0bb071f93f22fba53715384fa4fcd87b317894b93929"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/beamersapienza.tex",
+      "bytes": 11539,
+      "sha256": "dc55d75cd008216880857064caed59555a1ec7baaa53db2e1161fbd270424e5f"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/beamerthemesintef.sty",
+      "bytes": 9523,
+      "sha256": "72a37d4b9d1f3c3661f130d51794612b9dc0b6f076bf7ac2b905a8ed286d5e4c"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer/sintefcolor.sty",
+      "bytes": 993,
+      "sha256": "443ce5e70a388cf9b95287a4a2e36c53fbe6d64aaf2d0acf5825e19d5509f401"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/assets/xmu-beamer-template.zip",
+      "bytes": 803885,
+      "sha256": "25a022e1ae79d635ff7cc44e08bd72ab541e0dc1d121e0f07de43a7e5692de49"
+    },
+    {
+      "path": "skills/document-organization-and-formatting/references/templates.md",
+      "bytes": 4178,
+      "sha256": "7805f590d373e1d16aaba69cd6553e0e882bd6842e6aa0d436b189031fbf850d"
+    },
+    {
+      "path": "skills/response-format/SKILL.md",
+      "bytes": 4980,
+      "sha256": "0170bac5839acf55c89dd49043d5c808e1ca7a66744aa586eb8737483a5b3bb6"
+    },
+    {
+      "path": "skills/response-format/agents/openai.yaml",
+      "bytes": 382,
+      "sha256": "50ed1557e411428e25e445bb5cf409267bdfd7370783d3ccff0d9b00002570fc"
+    },
+    {
+      "path": "skills/response-format/assets/icon.svg",
+      "bytes": 1210,
+      "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+    },
+    {
+      "path": "历史记录/早期参考文献/Abul_Naga_2009_Statistical_Inference_for_Multidimensional_Inequality_Indices.pdf",
+      "bytes": 173488,
+      "sha256": "78660437a5951fa68b504355df6d8e068b62e97f04b3c8d575b9367efa43dc46"
+    },
+    {
+      "path": "历史记录/早期参考文献/Gastwirth-EstimationLorenzCurve-1972.pdf",
+      "bytes": 1619867,
+      "sha256": "690e7f1e4e36990175ddfb994e47747a840df7a5f0e9f89432ed2cc238a621e2"
+    },
+    {
+      "path": "历史记录/早期参考文献/Grothe_Kaechele_Schmid_2022_Multivariate_Lorenz_Curve_and_Gini.pdf",
+      "bytes": 1727840,
+      "sha256": "ecea7bc513e58876902f50391cbd109b5544352a211b0daa6c2ce5409f8f6446"
+    },
+    {
+      "path": "历史记录/早期参考文献/Koshevoy_Mosler_1995_Multivariate_Gini_Indices_Working_Paper.pdf",
+      "bytes": 248887,
+      "sha256": "25f6fb153c8a5b844eb7ac6af1b07e97cab37a20c750c244ea9a78c7f50b4b59"
+    },
+    {
+      "path": "历史记录/早期参考文献/Schechtman_Schechtman_2019_Gini_and_ROC.pdf",
+      "bytes": 235102,
+      "sha256": "84bf80ba0274b5c91e3a3e494913616ac56f9900a788b9584bd58145dfab7f12"
+    },
+    {
+      "path": "历史记录/早期参考文献/多维基尼文献_首批.zip",
+      "bytes": 2066147,
+      "sha256": "a1fbc0922586a065159f984c56c30b07a0cf90ae45770c338b62eb8f295b97b3"
+    },
+    {
+      "path": "历史记录/早期参考文献/多维收入不平等文献包.zip",
+      "bytes": 6628099,
+      "sha256": "bf6e9b1bb087efee91227e09818791604a308e466fcd9f85694ebb411dc8087f"
+    },
+    {
+      "path": "历史记录/早期参考文献/毕业论文_经典论文资料包.zip",
+      "bytes": 1365069,
+      "sha256": "99df103ba2226128a1d1f61f248150e28d3cdfe8c744e6eddbaa467a1f450d59"
+    },
+    {
+      "path": "历史记录/早期选题与综述/多维基尼系数统计推断_导师汇报问答稿_修订版.docx",
+      "bytes": 43903,
+      "sha256": "9ffcd6e236c756f51d20b39097aeb2d5557612d40e86d95c0d8d54a09be1e7ff"
+    },
+    {
+      "path": "历史记录/早期选题与综述/多维基尼系数统计推断_领域综述版.docx",
+      "bytes": 40781,
+      "sha256": "4dccb853949c3339c9c7ee0b7d4014e14e38bf2691e82c8fa690789534478a38"
+    },
+    {
+      "path": "历史记录/早期选题与综述/多维基尼系数统计推断_领域综述版.pdf",
+      "bytes": 183249,
+      "sha256": "9e736eaaf040d555fbb3d483c730da3e8a46515f79908ece6a3d798cdb6abc7e"
+    },
+    {
+      "path": "历史记录/早期选题与综述/多维基尼系数统计推断与联合推断_领域综述_修订版.docx",
+      "bytes": 41767,
+      "sha256": "e5188b397802212971b5b4c89394fc405b3812a48ad510afbcdfbba56cd4db87"
+    },
+    {
+      "path": "历史记录/早期选题与综述/多维基尼系数统计推断方向学习笔记_修改版.pdf",
+      "bytes": 180411,
+      "sha256": "2d3245e9fff14b28fb10acf5c3375fad4205749f003f65010f72a5b4189b5329"
+    },
+    {
+      "path": "历史记录/早期选题与综述/多维收入不平等测度与统计推断_学习笔记.pdf",
+      "bytes": 184465,
+      "sha256": "4b3aa647c3e7ea6bbcd83fe4c6e7d651ba5ca0ccf9bfdd878ffd7054c894db4e"
+    },
+    {
+      "path": "历史记录/早期选题与综述/毕业论文选题.docx",
+      "bytes": 176862,
+      "sha256": "df6f2033972f4120fb563fc66a9a9ddf449321dc35e80d3dab07399becd086c0"
+    },
+    {
+      "path": "历史记录/早期选题与综述/纪要.docx",
+      "bytes": 176862,
+      "sha256": "df6f2033972f4120fb563fc66a9a9ddf449321dc35e80d3dab07399becd086c0"
+    },
+    {
+      "path": "历史记录/早期选题与综述/领域综述--邱老师.docx",
+      "bytes": 24431,
+      "sha256": "6c8e2aa51729d5d0499bd9be5fb96f631180b63a9872f93d8d1e65c70747f6da"
+    },
+    {
+      "path": "历史记录/早期选题与综述/领域综述.docx",
+      "bytes": 24431,
+      "sha256": "6c8e2aa51729d5d0499bd9be5fb96f631180b63a9872f93d8d1e65c70747f6da"
+    },
+    {
+      "path": "历史记录/阶段实验/income_audit_20261030.zip",
+      "bytes": 1136827,
+      "sha256": "451fb23435c375b30cdeac7c6f2326346e1ba7af097d3ad6909a1b68db9adc66"
+    },
+    {
+      "path": "历史记录/阶段实验/null_gini_20261030.zip",
+      "bytes": 999142,
+      "sha256": "14435ca431759370fe48c7a7bf60041f3e2acc7b5efe9e173f4925d3c271f0f3"
+    },
+    {
+      "path": "历史记录/阶段实验/paired_gini_augmented_20261029.zip",
+      "bytes": 4321705,
+      "sha256": "95b7ba8f7853b2d0082b5e59f97d71fe2ea4e512f582c6f1b312008097a8a079"
+    },
+    {
+      "path": "历史记录/阶段实验/paired_gini_benchmark_20261029.zip",
+      "bytes": 8116881,
+      "sha256": "5b088dfd517f05444b0753e93b0eb1a33d846ffe367a91f010982fd58cda947c"
+    },
+    {
+      "path": "历史记录/阶段实验/paired_gini_diagnosis_20261029.zip",
+      "bytes": 782698,
+      "sha256": "337f09d49b6e9709a109db029c80471eac29f30afb405adf734dc370ed14e717"
+    },
+    {
+      "path": "历史记录/阶段实验/paired_gini_pilot_reproducible.zip",
+      "bytes": 180387,
+      "sha256": "ef4c5846719b3223a1a6f220437f93aa993b374a6142f5d8bb0f4c32a5baa17d"
+    },
+    {
+      "path": "历史记录/阶段实验/paired_gini_repair_20261029.zip",
+      "bytes": 968505,
+      "sha256": "dca28d98aa7d9640b5a46a006b0f1b0c083f3f1b4e247728973a9dcfa5aeb3d9"
+    },
+    {
+      "path": "历史记录/阶段实验/paired_gini_scenarios_20261029.zip",
+      "bytes": 7098568,
+      "sha256": "71a66c1fb14d4539a34f530a5514aa4b01db481cdf8771d5833ab02ef1814186"
+    },
+    {
+      "path": "历史记录/阶段实验/paired_gini_studentized_20261029.zip",
+      "bytes": 1123074,
+      "sha256": "55cb35a188bdfe9450cd3b7e06d13c5ea3e6fdf4503d2b3ef0c11387cc2448ca"
+    },
+    {
+      "path": "历史记录/阶段实验/学生化Bootstrap试验报告_20261029.md",
+      "bytes": 3749,
+      "sha256": "c6e9fc0974d74aa582e2d6564fa6aab80ed0048a421b916ffdc80a3ae1cfd494"
+    },
+    {
+      "path": "历史记录/阶段实验/小规模验证报告.md",
+      "bytes": 9188,
+      "sha256": "de9f495116284bfc30cb6edd84b64e12bd318afc864961c4ae3fb2551f236423"
+    },
+    {
+      "path": "历史记录/阶段实验/新增优势场景模拟结果_20261029.md",
+      "bytes": 10834,
+      "sha256": "66ce32587444313e46f66db1de145065d9d84cd308208561e9d53c221c064272"
+    },
+    {
+      "path": "历史记录/阶段实验/方法依据与推导.md",
+      "bytes": 6290,
+      "sha256": "3936dee4283f5485651cff935bfd9ee48d09c0f35b41475a7be4f448fe5aebdb"
+    },
+    {
+      "path": "历史记录/阶段实验/独立方案核验_20261029.md",
+      "bytes": 11751,
+      "sha256": "9fdca7dd1567f3e0370635c96cc404439528cb7894f939d8c52bd436ab8ea0e3"
+    },
+    {
+      "path": "历史记录/阶段实验/置信区间修正汇总_20261029.md",
+      "bytes": 3168,
+      "sha256": "3b90c57ef0b39fe5197c8aa9fd8d196e0aa3ecda57916ad943f2fb4e30013651"
+    },
+    {
+      "path": "历史记录/阶段实验/覆盖率排查报告_20261029.md",
+      "bytes": 8951,
+      "sha256": "5d4e4f8a9ed2102a517f6dc3664c1424191a8c8e39f33fcc0eadc312ced5e439"
+    },
+    {
+      "path": "历史记录/阶段实验/配对基尼强对照与区间核验_20261029.md",
+      "bytes": 11501,
+      "sha256": "cce7001c51bf65e25703fa1a601d3b1afcac919dad8b9adb3f364c6f2480c931"
+    },
+    {
+      "path": "历史记录/阶段实验/配对基尼研究路线与文献依据.md",
+      "bytes": 13910,
+      "sha256": "7b8b1e72ea3baf71ad4d509a1765730680e438489c710568d0bcd40adec9f037"
+    },
+    {
+      "path": "历史记录/阶段实验/配对工资数据适用性核验_20261030.md",
+      "bytes": 7182,
+      "sha256": "9ed0aabc4da57799d8fb49feb0895ec71060feca5247f52cbcc4ddf97dd76ce0"
+    },
+    {
+      "path": "历史记录/阶段实验/零基尼差与小幅变化模拟_20261030.md",
+      "bytes": 5367,
+      "sha256": "026f214b372bc6e9f24f587f0d2e5f8b3fb2f8605dab14cae5ccbb3f54d2a32d"
+    },
+    {
+      "path": "原始资料清单.csv",
+      "bytes": 10332,
+      "sha256": "0c0cd17d4f82e7825250bd2103f4cee86795e8917f0e6cd051ce831df1982d2f"
+    },
+    {
+      "path": "参考文献/导师推荐/Comparing correlated ROC curves for continuous diagnostic tests under density ratio models.pdf",
+      "bytes": 578943,
+      "sha256": "0bb254d1019f5e42790587300077f150b93a640c01e54aead7c7a054b8cd25bc"
+    },
+    {
+      "path": "参考文献/导师推荐/Jackknife empirical likelihood for comparing two Gini indices.pdf",
+      "bytes": 175998,
+      "sha256": "9cf04ebf1254804ebe8b52ec46dbb50011a7066df3060fb9eda3a454ff7bb022"
+    },
+    {
+      "path": "参考文献/导师推荐/Semi-parametric inference on Gini indices of two semi-continuous populations under density ratio models.pdf",
+      "bytes": 308642,
+      "sha256": "8eee678844299a21b763f50e56632376a0324418434cbb43b5c738e77eb7c0f0"
+    },
+    {
+      "path": "参考文献/导师推荐/Statistical inference for testing inequality indices with dependent samples.pdf",
+      "bytes": 195817,
+      "sha256": "2be3153ce0044aa15ca7f15a0a8a1e42c562cc4580316a48e54a37c2a14fd889"
+    },
+    {
+      "path": "参考文献/文献目录与阅读记录/paired_gini_literature_pool.md",
+      "bytes": 20335,
+      "sha256": "42413af54604a037d60942546e6af3d15ef41912552e161a15d842d3da2a034c"
+    },
+    {
+      "path": "参考文献/文献目录与阅读记录/毕业论文11篇文献目录与核心阅读记录.md",
+      "bytes": 9134,
+      "sha256": "1b4d736c6df43845fbcd51ba4910c660e5c10dfa4098ec9eccc19714b2302175"
+    },
+    {
+      "path": "参考文献/补充文献/Bootstrap Consistency for Empirical Likelihood in Density Ratio Models.pdf",
+      "bytes": 607100,
+      "sha256": "4c000bf411d499c5980aaa084d95f4f8ac7fd180aac4f674721639c98c8e514c"
+    },
+    {
+      "path": "参考文献/补充文献/Composite empirical likelihood for multisample clustered data.pdf",
+      "bytes": 2093123,
+      "sha256": "5c3e78055b2785ceef401ca742b0ce1df653a5d2c03cb8615112229b5a52dfc7"
+    },
+    {
+      "path": "参考文献/补充文献/Empirical likelihood methods for the Gini index.pdf",
+      "bytes": 108188,
+      "sha256": "d379dce27e61371fa07b76423a397d68cf2ddfce599f5981434eff93e02f6a70"
+    },
+    {
+      "path": "参考文献/补充文献/Inferences for case-control and semiparametric two-sample density ratio models.pdf",
+      "bytes": 432456,
+      "sha256": "5c79d00100f9ff46bc474575f4b8c334c65e5ed3f59a059bd2826be1612803b5"
+    },
+    {
+      "path": "参考文献/补充文献/Jackknife Empirical Likelihood.pdf",
+      "bytes": 1938134,
+      "sha256": "16d201c30d5b15b19e3d618a1caef55b1ab88662317cdd2e1a3f73e3c37f9157"
+    },
+    {
+      "path": "参考文献/补充文献/Reduce the computation in jackknife empirical likelihood for comparing two correlated Gini indices.pdf",
+      "bytes": 2050199,
+      "sha256": "6073efcebd5d6a0772ec89736ac928ca6ba434a978aa792095727999b726ee10"
+    },
+    {
+      "path": "参考文献/补充文献/Reliable inference for the Gini index.pdf",
+      "bytes": 1253062,
+      "sha256": "54a764f4f2a79c622bfe89119d418bf0fc3675a540df07d15c56ae65a390ed59"
+    },
+    {
+      "path": "导师汇报说明.docx",
+      "bytes": 125782,
+      "sha256": "98a96861f7f1968c5c9246d4fc19bdbfff1b4681b0055319f358059e7f131268"
+    },
+    {
+      "path": "开始这里.md",
+      "bytes": 4436,
+      "sha256": "5389db629a103daa2763b6a905db459b2acffb92fd0c0f9a809f5d1802cb3ef0"
+    },
+    {
+      "path": "往届论文/半连续数据下基尼系的统计推断及其应用_侯曼洋.pdf",
+      "bytes": 5352703,
+      "sha256": "0f64ba1cc402023280a6eb913ec5721048d86198d5c5594635c6e2894e924768"
+    },
+    {
+      "path": "往届论文/单调约束下基于病例对照数据的logistic回归模型拟合优度检验_刘哲煜.pdf",
+      "bytes": 3408277,
+      "sha256": "23e76073da2b328abcbc4ed6b65cf09392b8b015c5469d8c8db076b9b0299038"
+    },
+    {
+      "path": "往届论文/基于网络结构的多源高维数据整合研究_张晴雯.pdf",
+      "bytes": 6363356,
+      "sha256": "740efb1ff8268008939b97c144ffe1be2a031a351b9777d26a47d05fb517b039"
+    },
+    {
+      "path": "往届论文/基于贝叶斯邻域选择的微生物组数据图模型建模_杨温奇.pdf",
+      "bytes": 5108996,
+      "sha256": "74c9168564886556b7c345ca270cca2b0289fbbfe8f2d39ef9b504820c8779ef"
+    },
+    {
+      "path": "往届论文/纵向函数型数据的稳健主成分分析及预测方法_田若楠.pdf",
+      "bytes": 5833702,
+      "sha256": "4501d1b0d8c5588b815f894e903939124a2b7c140cafd1e55a48d3b6b8905e51"
+    },
+    {
+      "path": "往届论文/高维多分类PU学习及其应用_胡晗晖.pdf",
+      "bytes": 6031127,
+      "sha256": "e68620c247096f25bc04d286a15df178ddf9ab54d0763ddc6e957b18e82e1426"
+    },
+    {
+      "path": "模板/厦大中文模板XMU_Beamer_Template.zip",
+      "bytes": 803885,
+      "sha256": "25a022e1ae79d635ff7cc44e08bd72ab541e0dc1d121e0f07de43a7e5692de49"
+    },
+    {
+      "path": "模板/厦大经济论文模板20221209.zip",
+      "bytes": 2916081,
+      "sha256": "9256b1a5f8207ec41876cf9b8efad209758027b0a06a9c5ead79e1aab68e7bef"
+    },
+    {
+      "path": "模板/学位论文模板.docx",
+      "bytes": 96673,
+      "sha256": "4d84ac9ddd52d962e606f23b274210a378668a07cf31c0b9399e990ecbf05127"
+    },
+    {
+      "path": "毕业论文初稿.docx",
+      "bytes": 147325,
+      "sha256": "2a67af5ad81194a5ded980b0c821d074884c4b23a57a690ec13e398fcdbcf2e3"
+    },
+    {
+      "path": "研究材料/代码与核验材料/01_配对组合估计与Bootstrap_理论论证.md",
+      "bytes": 13790,
+      "sha256": "de32e448435ffb9e1582fc272e1cff358df3ba3ee3ad9a787b614204670ddb36"
+    },
+    {
+      "path": "研究材料/代码与核验材料/02_创新性与文献适用性审计.md",
+      "bytes": 7115,
+      "sha256": "2728f1907f53909c23048c385a63b52841705823ecdf758a3817b1975e13f743"
+    },
+    {
+      "path": "研究材料/代码与核验材料/03_wagepan实证与模型核验.md",
+      "bytes": 5460,
+      "sha256": "7ad36aad7fa92ff0d90208c65e58c1ba4255fcc62bb1282dcf0f29720b9a1aeb"
+    },
+    {
+      "path": "研究材料/代码与核验材料/04_统一模拟与敏感性核验.md",
+      "bytes": 8972,
+      "sha256": "68dec72a4d7f360edb6a4814d14b9880d65bba06f6fd1b3da111aa6430d3b72f"
+    },
+    {
+      "path": "研究材料/代码与核验材料/README.md",
+      "bytes": 1764,
+      "sha256": "0357ec974e6dd2cf6f9ee4890c4c975f4a807b9b6b13952a800a2a13057ba15a"
+    },
+    {
+      "path": "研究材料/代码与核验材料/empirical/annual_descriptives.csv",
+      "bytes": 1142,
+      "sha256": "3011a6b830943b731ef42a7f1789953c183fc9daf0e9bda19b64f222f3f6bdef"
+    },
+    {
+      "path": "研究材料/代码与核验材料/empirical/bootstrap_degree1.npz",
+      "bytes": 483666,
+      "sha256": "74a6cc6b5507baeb27ba64880dab5cbbe56ef3020808dc676f59a099cc76da45"
+    },
+    {
+      "path": "研究材料/代码与核验材料/empirical/bootstrap_degree2.npz",
+      "bytes": 353768,
+      "sha256": "664cf68066904fbdd7e0ae855d4562dc7be313e983516331e304e86fa70d0a10"
+    },
+    {
+      "path": "研究材料/代码与核验材料/empirical/bootstrap_degree3.npz",
+      "bytes": 415517,
+      "sha256": "7ef89f73da6598eff0bfc5beae7c0c37544edfd1b84811a2e51ab7bb14ca38b9"
+    },
+    {
+      "path": "研究材料/代码与核验材料/empirical/complete_empirical.py",
+      "bytes": 5101,
+      "sha256": "e16f39c6ef6a3e309051965d81061a3672c3238e50bc5620de1bcdf7aa6f4f00"
+    },
+    {
+      "path": "研究材料/代码与核验材料/empirical/empirical_summary.png",
+      "bytes": 105466,
+      "sha256": "16faf6cf29706c26f9cdced891c3d7758c672fabdce7c99887c6628154dc7afd"
+    },
+    {
+      "path": "研究材料/代码与核验材料/empirical/results.json",
+      "bytes": 15596,
+      "sha256": "461cc3f8ecbdf9c0ecf9701b9e7b8a829e8fd079444521ab6df6bfd4295374bc"
+    },
+    {
+      "path": "研究材料/代码与核验材料/empirical/wagepan.csv",
+      "bytes": 525421,
+      "sha256": "fde2f64a1ae7d153813cd679af2c6f4ce115767566a6751ce222f41a8efb9727"
+    },
+    {
+      "path": "研究材料/代码与核验材料/environment.json",
+      "bytes": 265,
+      "sha256": "b1106791f10dab4a50593d53b8abdf13cab6a82dbf156b9bebd2b653e5856e39"
+    },
+    {
+      "path": "研究材料/代码与核验材料/final_checks.json",
+      "bytes": 1035,
+      "sha256": "1bde7861066f59ad64ffbd57767dc580b205ceeac0ba55e8ad6b505661a61415"
+    },
+    {
+      "path": "研究材料/代码与核验材料/finalize_results.py",
+      "bytes": 11948,
+      "sha256": "574b7d822b1b87aa867077d16844bab0a9eae00b1ee6db437c0c1ba218b64326"
+    },
+    {
+      "path": "研究材料/代码与核验材料/formal_comparisons.json",
+      "bytes": 48190,
+      "sha256": "b10e5a59214fb2a3335d8706f85043d28df5b21b62fd1c1c60b838bac427c6c2"
+    },
+    {
+      "path": "研究材料/代码与核验材料/manifest.json",
+      "bytes": 4936,
+      "sha256": "78dd27fc5d69e16e2458b67f168bd55d7ffda359daf1c2418e8d4be92899fb69"
+    },
+    {
+      "path": "研究材料/代码与核验材料/null_power.png",
+      "bytes": 83538,
+      "sha256": "4511b7e3931dedb66f39a727acbabaad647cf44d0e16490b17d9f22634f5b182"
+    },
+    {
+      "path": "研究材料/代码与核验材料/plot_results.py",
+      "bytes": 2293,
+      "sha256": "0376abdcf387efbf2f7791d03439fe9c9329c40a905c40879aba147e5813fb03"
+    },
+    {
+      "path": "研究材料/代码与核验材料/references.json",
+      "bytes": 3491,
+      "sha256": "74b0721c7213c12a394003462cdf7a0a2ce7e099ffe44a173d61dadafe80c58f"
+    },
+    {
+      "path": "研究材料/代码与核验材料/requirements.txt",
+      "bytes": 76,
+      "sha256": "9fe146db44abe1a4bbc26ed7272ee78ed7bd221f21b359f852ceca9d0c78171b"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/B_design.json",
+      "bytes": 292,
+      "sha256": "83e20b9c8419d30cc6ce9856ea05b882da486c518370dfe628ffa162b13a7ad2"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/B_replicates.jsonl",
+      "bytes": 1625994,
+      "sha256": "e37e9a6da18f5cba78781b27e3969c2860ae860a577dece0a0078cde404f1632"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/B_summary.json",
+      "bytes": 2043,
+      "sha256": "c083d4d1575369470b0aa5dd027727241f6ba8a3ab564b7390ffa9d368186fa3"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/completion.json",
+      "bytes": 124,
+      "sha256": "143578be8e38444b78bd70dcbeb743e6991d72aa105287e8237fb8056bbe6abd"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/design.json",
+      "bytes": 2799,
+      "sha256": "523aeef688cf2e1edb242a74419bc22d943abb6054e71f73e75fd286aad6fe61"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/methods/paired_gini_augmented/core.py",
+      "bytes": 8054,
+      "sha256": "1f93987073c2d82305ddc9d448de3e088990eb0a20ea3c0228717e95e103c6b8"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/methods/paired_gini_benchmark/batch.py",
+      "bytes": 2480,
+      "sha256": "5ce1766df90450ca621b4cdbac1bc6b7221b9e093d5ecd6522f7f8ff5d106e5d"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/methods/paired_gini_benchmark/jel.py",
+      "bytes": 2414,
+      "sha256": "539f1b1385044270df80cc05b4281470c7ba5d6b8c98eb22cd782f1ab5dbea7a"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/methods/paired_gini_benchmark/main_validation.py",
+      "bytes": 4223,
+      "sha256": "f537b45e4d7eadc37210f0a36d8e01b45ada57b910106eff36afe2a2d9d61030"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/methods/paired_gini_benchmark/model.py",
+      "bytes": 1804,
+      "sha256": "42f0f92407703cfd3cd1d85c049be80eeea42f5661ec066a6a795583a6f5ebbc"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/raw_log_status.json",
+      "bytes": 120,
+      "sha256": "ecb425434650631a807f062e7fe098c69515caf465a06c7eb7aeca7dfafb8695"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/replicates.jsonl",
+      "bytes": 10866935,
+      "sha256": "c0d5286151c7295704d73a0b16ba72d0c312944bee448041b4d23d903b4a19a9"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/run_B_sensitivity.py",
+      "bytes": 2912,
+      "sha256": "6e16e3546f37df8f4a51bcd3ea251817b40df92408e1afa90bd39ced68190b6e"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/run_formal.py",
+      "bytes": 6081,
+      "sha256": "36fe1b2f6615dcbe785ce09f782ba9694736f435fe9c9d7026d3f475d7a4bc31"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation/summary.json",
+      "bytes": 91527,
+      "sha256": "763787df621f362971ce0d16f80ba189acc8b5a0cbbb807c78626befab552abd"
+    },
+    {
+      "path": "研究材料/代码与核验材料/simulation_comparison.png",
+      "bytes": 161682,
+      "sha256": "b74fce0bbe9aa7c72cb739b28fae57d0a40ee8ba89474449b0b5d04986902e81"
+    },
+    {
+      "path": "研究材料/代码与核验材料/theory_checks.json",
+      "bytes": 2010,
+      "sha256": "c8189f72af45b758d571bdc4b7c56699651ab9b319fb3db730c44765ab2775e7"
+    },
+    {
+      "path": "研究材料/代码与核验材料/theory_checks.py",
+      "bytes": 2125,
+      "sha256": "8794c9c80604bbe9541b3dfc0ba9c55d4168dc31ca7b0c11a018848b7bba3539"
+    },
+    {
+      "path": "研究材料/代码与核验材料/导师追问与回答依据.md",
+      "bytes": 7468,
+      "sha256": "2d940379e0ecd59c3230302a45c648ffaefebb616dade3dcb65fa24e601dc263"
+    },
+    {
+      "path": "研究材料/代码与核验材料/排版程序/build_content.py",
+      "bytes": 10608,
+      "sha256": "92396366bd71656250436f9a9fd520597337bce39bcda93eea5d02314b34be9b"
+    },
+    {
+      "path": "研究材料/代码与核验材料/排版程序/style_docx.py",
+      "bytes": 10308,
+      "sha256": "78fbd455cca41ada4022c46742a60cc6ee9e45dd81fa55d7cdb16f138cfe4d6b"
+    },
+    {
+      "path": "研究材料/代码与核验材料/排版程序/学位论文模板.docx",
+      "bytes": 96673,
+      "sha256": "4d84ac9ddd52d962e606f23b274210a378668a07cf31c0b9399e990ecbf05127"
+    },
+    {
+      "path": "研究材料/代码与核验材料/排版程序/整合后报告内容.md",
+      "bytes": 35976,
+      "sha256": "e7ff34c1d4515203f2757c1f5d0dc75e7ebddccbb8d875d56205af3beaf20b09"
+    },
+    {
+      "path": "研究材料/代码与核验材料/排版程序/最终核验.json",
+      "bytes": 259,
+      "sha256": "305d0d20d08969eaab76f4da14928c6cecd25e4abebbc8e744f61e8d7ea19770"
+    },
+    {
+      "path": "研究材料/代码与核验材料/排版程序/版式核验.json",
+      "bytes": 497,
+      "sha256": "1054cdbebd1a88c532e3dfa6cd28c9528d04a05f28527de8df288308ff1c9508"
+    },
+    {
+      "path": "研究材料/代码与核验材料/排版程序/选题内容源.md",
+      "bytes": 17825,
+      "sha256": "c0ac2f200c715a6f6d0659832ebf4eae369e79d12d52d334e816d5afa8cd2615"
+    },
+    {
+      "path": "研究材料/代码与核验材料/正式模拟全部结果.csv",
+      "bytes": 38346,
+      "sha256": "3ac22253492bdf390cdeeae4221bb6fea5c4dec5b2eb1ed465e2ef59aa48ba3a"
+    },
+    {
+      "path": "研究材料/毕业论文主计划与推进记录.md",
+      "bytes": 22246,
+      "sha256": "d6f4ad0c5a788f175cc029441a2f1a253d150daa305941cc566d57706e73eba6"
+    }
+  ]
+}
