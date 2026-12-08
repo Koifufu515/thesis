@@ -89,11 +89,35 @@
 
 == 研究背景
 
-【填写研究背景。】
+收入分配不平等是经济学研究的重要议题，如何准确描述不同群体在总收入中的分配状况，并对总体间的收入分配差异进行统计比较，一直是收入分配研究的重要内容。传统研究通常采用 Gini 指数等综合性指标衡量收入不平等程度，但单一综合指标难以直接呈现收入分布不同位置的具体变化。相较之下，收入份额（Income Shares）能够直接反映特定收入群体所占有的总收入比例，为分析收入分配结构提供了更具针对性的统计信息。
+
+Palma Ratio 是基于收入份额构造的收入不平等测度指标，其定义为最高收入 10% 人口的收入份额与最低收入 40% 人口的收入份额之比。Palma（2011）关于收入分布中间群体与两端群体差异的研究，以及 Cobham and Sumner（2013）对 Palma 指标的系统讨论，推动了该指标在收入分配研究中的应用。与综合性不平等指标相比，Palma Ratio 将关注点直接放在收入分布的顶部与底部，能够直观反映两端群体之间的相对收入差距。因此，Income Shares 不仅是描述收入分配结构的基础统计量，也是构造具有明确经济学解释的收入不平等指标的重要基础。
+
+随着收入分配研究从描述性测度逐渐转向统计推断，如何准确估计收入份额及其函数，并对不同总体之间的差异进行统计检验，成为值得进一步研究的问题。Beach and Davidson（1983）对 Lorenz Curve 和 Income Shares 的统计推断进行了系统研究，推导了相关统计量的渐近方差—协方差结构。Beach and Davidson（2025）进一步研究了分位数均值和收入份额的标准误及其相关分布统计量，为收入分配指标的统计推断提供了新的工具。这些研究表明，收入份额不仅可以用于描述收入分配，也能够作为正式统计推断的研究对象。
+
+在多个总体的联合统计推断方面，密度比模型（Density Ratio Model，DRM）提供了一种半参数建模思路。该模型通过刻画不同总体概率分布之间的密度比关系，在不完全指定各总体分布形式的情况下，利用多个总体的样本信息进行联合估计。Chen and Liu（2013）研究了 DRM 下多个总体的分位数及分位数函数估计，为基于多个样本开展分位数统计推断提供了理论基础。Yuan、Li and Wu（2023）进一步将 DRM 与最大经验似然估计（Maximum Empirical Likelihood Estimation，MELE）结合，研究两个总体 Gini 指数及其差值的半参数统计推断，建立了相应的渐近理论、置信区间和假设检验方法。
+
+与此同时，Zhuang et al.（2026）已经研究了 DRM 下 Lorenz Curve 的估计及 Lorenz Dominance 检验，建立了相关估计过程的渐近理论。因此，本文不以整条 Lorenz Curve 的估计、过程推断或 Lorenz Dominance 检验为研究目标，而是聚焦于具有明确经济学含义的有限个指定收入份额及其构造的 Palma Ratio。需要注意的是，Income Shares 与 Lorenz Curve 在数学上存在直接联系，因此不能将固定分位点收入份额的渐近性质简单视为完全空白的研究领域。
+
+基于上述研究背景，本文拟在两个独立正值连续收入总体的 DRM 框架下，利用 MELE 联合估计两个总体在指定分位点上的 Income Shares，研究其联合统计性质，并进一步将 Palma Ratio 表示为收入份额的函数，开展相应的区间估计与假设检验。通过与完全非参数估计方法进行比较，并结合 Monte Carlo 模拟和真实收入数据应用，考察 DRM 在收入份额及其函数统计推断中的适用性与实际效果。
 
 == 意义和创新点（个人贡献）
 
-【填写研究意义及拟完成的个人贡献。】
+本文研究具有一定的理论意义和实际应用价值。
+
+从理论意义来看，本文将研究重点放在两个总体的 Income Shares 及其函数的联合统计推断上，在现有密度比模型半参数推断框架下，进一步考察多个指定收入份额的联合估计及其统计性质。通过研究 Income Shares 的联合渐近分布及其协方差结构，为利用多个总体样本信息开展收入分配指标推断提供理论参考。
+
+从方法应用来看，本文以 Palma Ratio 为具体研究对象，将其表示为多个 Income Shares 的非线性函数，利用 Delta Method 建立相应的渐近推断方法，进一步构造置信区间和总体间差异的假设检验。该研究有助于将基础收入份额的统计推断拓展至具有明确经济学解释的收入不平等指标。
+
+本文拟重点开展的工作及个人贡献体现在以下几个方面：
+
+（1）将两样本 DRM-MELE 框架应用于多个指定 Income Shares 的联合估计，研究两个总体在底部 40% 和底部 90% 分位点对应的收入份额，并与分别基于各总体样本的非参数经验估计进行比较。
+
+（2）研究多个 Income Shares 的联合统计性质，并将其推广至两个总体的 Palma Ratio 及其一般光滑函数，重点建立相应的渐近方差估计、置信区间和假设检验方法。
+
+（3）通过 Monte Carlo 模拟和真实收入数据应用，系统评价 DRM-MELE 与 EMP 在点估计和统计推断方面的表现，分析模型设定、样本规模及总体分布差异对估计效果的影响。
+
+需要说明的是，Zhuang et al.（2026）已经建立了 DRM 下 Lorenz Curve 的过程渐近理论，因此本文不会将固定 Income Shares 的渐近正态性本身直接宣称为全新的理论突破。研究的具体贡献仍需结合已有过程理论与 Palma Ratio 相关推断文献进一步核对，重点落实在目标函数的统计推断、可实施的方差估计、效率比较及有限样本表现上。
 
 = 文献综述
 
@@ -295,24 +319,65 @@ DRM-MELE 的估计效果依赖于密度比模型设定的合理性，且渐近�
 
 = 论文提纲
 
-【填写拟定的章节结构。】
+本文拟围绕密度比模型下两个总体的 Income Shares 及 Palma Ratio 的半参数统计推断展开研究，全文拟分为七章。
+
+第一章 绪论。介绍收入分配测度的研究背景与意义，梳理相关研究的发展脉络，明确本文的研究问题、研究目标、研究方法及可能贡献。
+
+第二章 文献综述与理论基础。梳理 Income Shares、Palma Ratio、收入分配统计推断及密度比模型相关研究，介绍 DRM 与 MELE 的基本理论，为后续估计方法和统计推断提供理论依据。
+
+第三章 密度比模型下 Income Shares 的联合估计。建立两个独立正值连续总体的密度比模型，介绍最大经验似然估计方法，构造两个总体在指定分位点下的 Income Shares 估计量，并与非参数经验估计方法进行比较。
+
+第四章 Income Shares 与 Palma Ratio 的联合统计推断。研究多个 Income Shares 估计量的联合渐近性质及方差—协方差结构，利用 Delta Method 推导两个总体 Palma Ratio 及其一般光滑函数的渐近分布，构造相应的置信区间和假设检验方法，并考察相关估计量的渐近效率。
+
+第五章 Monte Carlo 模拟实验。设计满足密度比模型的数据生成过程，在不同分布设定和样本规模下开展模拟实验，比较 DRM-MELE 与 EMP 在点估计、区间估计和假设检验方面的表现，并进行必要的稳健性分析。
+
+第六章 真实数据实证应用。搜集具有可比性的实际收入数据，介绍数据来源、样本特征及变量处理过程，应用 DRM-MELE 估计两个总体的 Income Shares 和 Palma Ratios，并与非参数估计结果进行比较，分析总体间收入分配结构及其两端差异，开展相应的统计推断和模型适用性分析。
+
+第七章 结论与展望。总结本文的主要理论结果、模拟实验发现和实证分析结论，讨论研究方法的适用条件与局限，并提出后续研究方向。
 
 = 预期进度
 
-+ 第一阶段：【填写时间与工作内容。】
-+ 第二阶段：【填写时间与工作内容。】
-+ 第三阶段：【填写时间与工作内容。】
-+ 第四阶段：【填写时间与工作内容。】
+本文预计于2028年6月完成学位论文，拟按照理论研究、模拟实验、实际数据应用和论文撰写的顺序推进。
+
+#block[
+  #set text(size: 10.5pt)
+  #set par(first-line-indent: 0pt, justify: false, leading: 0.55em)
+  #table(
+    columns: (58pt, 99pt, 1fr),
+    align: (center + horizon, center + horizon, left + horizon),
+    inset: (x: 6pt, y: 4pt),
+    stroke: 0.45pt,
+    table.header([*阶段*], [*时间*], [*主要工作*]),
+    [第一阶段], [2026.12—2027.03], [完善 DRM-MELE 估计方法，推进 Income Shares 点估计性质及联合渐近理论推导，完善现有点估计模拟实验。],
+    [第二阶段], [2027.03—2027.06], [完成 Income Shares 联合统计推断及 Palma Ratio 函数推断的理论分析，研究方差估计、置信区间和假设检验方法。],
+    [第三阶段], [2027.06—2027.09], [完善 Monte Carlo 模拟实验，比较 DRM-MELE 与 EMP 的点估计、区间估计和假设检验表现，开展稳健性分析。],
+    [第四阶段], [2027.07—2027.10], [搜集和筛选实际收入数据，核查数据可比性、收入变量定义及 DRM 模型适用条件，完成数据整理。],
+    [第五阶段], [2027.10—2028.03], [开展真实数据实证应用，完成论文主体章节初稿，整合理论推导、模拟结果和实证分析。],
+    [第六阶段], [2028.03—2028.06], [根据导师意见修改论文，完善理论证明和实证分析，完成学位论文定稿及答辩准备。],
+  )
+]
 
 #pagebreak()
 = 参考文献
 
-+ Beach, C. M., & Davidson, R. (1983). Distribution-Free Statistical Inference with Lorenz Curves and Income Shares. _The Review of Economic Studies_, 50(4), 723–735. #link("https://doi.org/10.2307/2297772")[DOI]
-+ Beach, C. M., & Davidson, R. (2025). Quantile Means and Quantile Share Standard Errors and a Toolbox of Distributional Statistics. _Econometric Reviews_, 44(8), 1166–1185. #link("https://doi.org/10.1080/07474938.2025.2486993")[DOI]
-+ Chen, J., & Liu, Y. (2013). Quantile and Quantile-Function Estimations under Density Ratio Model. _The Annals of Statistics_, 41(3), 1669–1692. #link("https://doi.org/10.1214/13-AOS1129")[DOI]
++ PALMA J G. Homogeneous Middles vs. Heterogeneous Tails, and the End of the ‘Inverted-U’: It's All About the Share of the Rich[J]. Development and Change, 2011, 42(1): 87-153. DOI: 10.1111/j.1467-7660.2011.01694.x.
+
++ COBHAM A, SUMNER A. Is It All About the Tails? The Palma Measure of Income Inequality[R]. Center for Global Development Working Paper No. 343, 2013.
+
++ COBHAM A, SCHLÖGL L, SUMNER A. Inequality and the Tails: The Palma Proposition and Ratio[J]. Global Policy, 2016, 7(1): 25-36. DOI: 10.1111/1758-5899.12320.
+
++ BEACH C M, DAVIDSON R. Distribution-Free Statistical Inference with Lorenz Curves and Income Shares[J]. The Review of Economic Studies, 1983, 50(4): 723-735. DOI: 10.2307/2297772.
+
++ BEACH C M, DAVIDSON R. Quantile Means and Quantile Share Standard Errors and a Toolbox of Distributional Statistics[J]. Econometric Reviews, 2025, 44(8): 1166-1185. DOI: 10.1080/07474938.2025.2486993.
+
++ CHEN J, LIU Y. Quantile and Quantile-Function Estimations under Density Ratio Model[J]. The Annals of Statistics, 2013, 41(3): 1669-1692. DOI: 10.1214/13-AOS1129.
+
++ YUAN M, LI P, WU C. Semi-parametric Inference on Gini Indices of Two Semi-continuous Populations under Density Ratio Models[J]. The Econometrics Journal, 2023, 26(2): 174-188. DOI: 10.1093/ectj/utac028.
+
++ ZHUANG W, YANG W, LIAO W, et al. Semiparametric Tests for Lorenz Dominance Based on Density Ratio Model[J]. Journal of Statistical Planning and Inference, 2026, 242: 106361. DOI: 10.1016/j.jspi.2025.106361.
+
 + Cobham, A., & Sumner, A. (2014). Is Inequality All About the Tails? The Palma Measure of Income Inequality. _Significance_, 11(1).
-+ Cobham, A., Schlögl, L., & Sumner, A. (2016). Inequality and the Tails: The Palma Proposition and Ratio. _Global Policy_, 7(1), 25–36. #link("https://doi.org/10.1111/1758-5899.12320")[DOI]
+
 + Lorenz, M. O. (1905). Methods of Measuring the Concentration of Wealth. _Publications of the American Statistical Association_, 9(70), 209–219.
+
 + Yuan, M., Wang, C., Lin, B., & Li, P. (2022). Semiparametric Inference on General Functionals of Two Semicontinuous Populations. _Annals of the Institute of Statistical Mathematics_, 74, 451–472. #link("https://doi.org/10.1007/s10463-021-00804-4")[DOI]
-+ Yuan, M., Li, P., & Wu, C. (2023). Semi-parametric Inference on Gini Indices of Two Semi-continuous Populations under Density Ratio Models. _The Econometrics Journal_, 26(2), 174–188. #link("https://doi.org/10.1093/ectj/utac028")[DOI]
-+ Zhuang, W., Yang, W., Liao, W., & Liu, Y. (2026). Semiparametric Tests for Lorenz Dominance Based on Density Ratio Model. _Journal of Statistical Planning and Inference_, 242, 106361. #link("https://doi.org/10.1016/j.jspi.2025.106361")[DOI]
