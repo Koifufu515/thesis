@@ -55,7 +55,7 @@
 #pagebreak()
 #set page(
   margin: (left: 84pt, right: 80pt, top: 61pt, bottom: 53pt),
-  numbering: "1",
+  numbering: "i",
   number-align: center + bottom,
 )
 #counter(page).update(1)
@@ -84,6 +84,8 @@
 ]
 
 #pagebreak()
+#set page(numbering: "1")
+#counter(page).update(1)
 
 = 研究背景、意义和创新点
 
@@ -333,23 +335,26 @@ Palma Ratio 是由两个收入份额构成的非线性比率，其估计精度�
 
 = 预期进度
 
-本文预计于2028年6月完成学位论文，拟按照理论研究、模拟实验、实际数据应用和论文撰写的顺序推进。
+研究计划自 2026 年 12 月推进至 2027 年 12 月，依次完成理论推导、模拟比较、实证应用和论文修订。
 
-#block[
+#block(breakable: false)[
   #set text(size: 10.5pt)
   #set par(first-line-indent: 0pt, justify: false, leading: 0.55em)
   #table(
-    columns: (58pt, 99pt, 1fr),
-    align: (center + horizon, center + horizon, left + horizon),
-    inset: (x: 6pt, y: 4pt),
-    stroke: 0.45pt,
-    table.header([*阶段*], [*时间*], [*主要工作*]),
-    [第一阶段], [2026.12—2027.03], [完善 DRM-MELE 估计方法，推进 Income Shares 点估计性质及联合渐近理论推导，完善现有点估计模拟实验。],
-    [第二阶段], [2027.03—2027.06], [完成 Income Shares 联合统计推断及 Palma Ratio 函数推断的理论分析，研究方差估计、置信区间和假设检验方法。],
-    [第三阶段], [2027.06—2027.09], [完善 Monte Carlo 模拟实验，比较 DRM-MELE 与 EMP 的点估计、区间估计和假设检验表现，开展稳健性分析。],
-    [第四阶段], [2027.07—2027.10], [搜集和筛选实际收入数据，核查数据可比性、收入变量定义及 DRM 模型适用条件，完成数据整理。],
-    [第五阶段], [2027.10—2028.03], [开展真实数据实证应用，完成论文主体章节初稿，整合理论推导、模拟结果和实证分析。],
-    [第六阶段], [2028.03—2028.06], [根据导师意见修改论文，完善理论证明和实证分析，完成学位论文定稿及答辩准备。],
+    columns: (151pt, 1fr),
+    align: (left + top, left + top),
+    inset: (x: 6pt, y: 6pt),
+    stroke: none,
+    table.header(
+      table.hline(stroke: 1pt),
+      [*计划时间*], [*主要任务*],
+      table.hline(stroke: 0.5pt),
+    ),
+    [2026 年 12 月至 2027 年 2 月], [完成开题答辩，按反馈完善收入份额的联合渐近推导，核对估计程序与基准模拟结果。],
+    [2027 年 3 月至 4 月], [完成帕尔马比率的推断方法，比较 DRM-MELE 与 EMP 的点估计、区间估计和检验表现，整理模拟结果。],
+    [2027 年 5 月至 6 月], [筛选收入定义可比的公开微观数据，核查密度比模型的适用性，完成实证分析和论文初稿。],
+    [2027 年 7 月至 12 月], [根据导师意见修订理论证明和实证分析，完成论文定稿，并推进预答辩、送审和正式答辩准备。],
+    table.hline(stroke: 1pt),
   )
 ]
 
